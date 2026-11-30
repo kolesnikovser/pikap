@@ -1,0 +1,10 @@
+test_abstract (lab_python_oop.test_shapes.ShapeTests.test_abstract) ... ok
+test_circle (lab_python_oop.test_shapes.ShapeTests.test_circle) ... ok
+test_invalid_size (lab_python_oop.test_shapes.ShapeTests.test_invalid_size) ... ok
+test_rectangle (lab_python_oop.test_shapes.ShapeTests.test_rectangle) ... ok
+test_square (lab_python_oop.test_shapes.ShapeTests.test_square) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK

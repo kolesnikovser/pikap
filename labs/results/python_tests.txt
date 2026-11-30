@@ -1,0 +1,20 @@
+python -m unittest discover -s tests -v
+test_bad_coefficients_are_reentered (test_labs.EquationTests.test_bad_coefficients_are_reentered) ... ok
+test_branches_for_all_paradigms (test_labs.EquationTests.test_branches_for_all_paradigms) ... ok
+test_direct_console_launches (test_labs.EquationTests.test_direct_console_launches) ... ok
+test_generated_equations_and_small_root (test_labs.EquationTests.test_generated_equations_and_small_root) ... ok
+test_partial_arguments (test_labs.EquationTests.test_partial_arguments) ... ok
+test_decorator_output_arguments_and_return_identity (test_labs.FunctionalTests.test_decorator_output_arguments_and_return_identity) ... ok
+test_field_single_multiple_and_false_values (test_labs.FunctionalTests.test_field_single_multiple_and_false_values) ... ok
+test_original_dataset (test_labs.FunctionalTests.test_original_dataset) ... ok
+test_processing_pipeline (test_labs.FunctionalTests.test_processing_pipeline) ... ok
+test_random_count_and_inclusive_bounds (test_labs.FunctionalTests.test_random_count_and_inclusive_bounds) ... ok
+test_sort_both_variants (test_labs.FunctionalTests.test_sort_both_variants) ... ok
+test_timers_on_success_and_exception (test_labs.FunctionalTests.test_timers_on_success_and_exception) ... ok
+test_unique_options (test_labs.FunctionalTests.test_unique_options) ... ok
+test_unique_preserves_first_and_accepts_generator (test_labs.FunctionalTests.test_unique_preserves_first_and_accepts_generator) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.896s
+
+OK

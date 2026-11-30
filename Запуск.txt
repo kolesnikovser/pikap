@@ -1,0 +1,71 @@
+БКИТ • Шесть лабораторных работ • Вариант 14
+
+Распакуйте архив. В папке reports находятся шесть редактируемых отчётов
+Word с титульными листами. В папке labs находятся исходники, данные,
+тесты и сохранённый вывод в results. Нумерация повторяет список курса:
+№1, №2, объединённая №3–4, №5, №6 Rust и альтернативная №6 Telegram.
+
+Подготовка Python в Windows (PowerShell)
+Откройте PowerShell в корне распакованного архива и выполните:
+  cd labs
+  py -m venv .venv
+  .\.venv\Scripts\python.exe -m pip install -r requirements-course.txt
+  $python = (Resolve-Path .\.venv\Scripts\python.exe).Path
+
+Используйте Python 3.10 или новее. Следующие блоки начинаются из labs.
+В Linux/macOS интерпретатор окружения находится в .venv/bin/python.
+
+№1 • Три решения биквадратного уравнения
+  & $python lab_python_intro/procedural.py 1 -5 4
+  & $python lab_python_intro/object_oriented.py 1 -5 4
+  & $python lab_python_intro/functional.py 1 -5 4
+Без аргументов программа запросит A, B и C. Для примера корни: −2, −1, 1, 2.
+
+№2 • Объектно-ориентированный Python
+  cd oop
+  & $python main.py
+  & $python -m unittest discover -v
+  cd ..
+Синий прямоугольник и красный квадрат имеют площадь 196.
+Площадь зелёного круга равна 196π.
+
+№3–4 • Функциональный Python
+  & $python lab_python_fp/field.py
+  & $python lab_python_fp/gen_random.py
+  & $python lab_python_fp/unique.py
+  & $python lab_python_fp/sort.py
+  & $python lab_python_fp/print_result.py
+  & $python lab_python_fp/cm_timer.py
+  & $python lab_python_fp/process_data.py lab_python_fp/data_light.json
+Общий набор проверок для работ №1 и №3–4:
+  & $python -m unittest discover -s tests -v
+
+№5 • Модульное тестирование
+  cd lab05
+  & $python -m unittest -v
+  & $python -m behave
+  cd ..
+4 модульных теста и 4 BDD-сценария проверяют генератор из работы №3–4.
+
+№6 • Rust
+Для запуска необходимы Cargo и компилятор Rust (https://rustup.rs).
+  cd rust06
+  cargo run
+  cargo run -- 2 -9 0 5
+  cargo test
+  cd ..
+
+№6 • Telegram-бот
+  cd bot06
+  & $python demo.py
+Команда запускает локальный пример с восемью входящими обновлениями.
+Для подключения своего бота получите токен у @BotFather. В том же окне
+PowerShell можно передать токен без отображения вводимых символов:
+  $env:TELEGRAM_BOT_TOKEN = [System.Net.NetworkCredential]::new('', (Read-Host 'Токен' -AsSecureString)).Password
+  & $python bot.py
+Отправьте /start в чате с ботом, выберите «Круг» или «Квадрат» и введите
+размер. Кнопка «В меню» отменяет текущий ввод. Для остановки нажмите Ctrl+C.
+  Remove-Item Env:TELEGRAM_BOT_TOKEN
+  cd ..
+
+Страница курса: https://github.com/ugapanyuk/BKIT_2022#лабораторные-работы

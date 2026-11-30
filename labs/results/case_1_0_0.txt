@@ -1,0 +1,4 @@
+python lab_python_intro/procedural.py 1 0 0
+A = 1; B = 0; C = 0
+D = 0
+Действительные корни: 0

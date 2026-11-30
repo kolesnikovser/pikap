@@ -1,0 +1,9 @@
+test_bounds_and_count (test_sampler.SamplerTests.test_bounds_and_count) ... ok
+test_invalid_arguments (test_sampler.SamplerTests.test_invalid_arguments) ... ok
+test_lazy (test_sampler.SamplerTests.test_lazy) ... ok
+test_zero_count (test_sampler.SamplerTests.test_zero_count) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK

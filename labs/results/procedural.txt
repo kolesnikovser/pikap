@@ -1,0 +1,4 @@
+python lab_python_intro/procedural.py 1 -5 4
+A = 1; B = -5; C = 4
+D = 9
+Действительные корни: -2; -1; 1; 2
